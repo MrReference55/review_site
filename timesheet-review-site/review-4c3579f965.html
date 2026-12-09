@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Internship Timesheet Review</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Internship Timesheet Review</h1>
+<p>Review each document below, then sign and submit the form at the bottom of the page.</p></header>
+<main>
+<section id="docs">
+<h2>Documents</h2>
+<div class="tabs" id="tabs"></div>
+<iframe id="viewer" title="PDF viewer"></iframe>
+<p class="small">PDF not showing on your device? <a id="openlink" href="#" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+</section>
+<section id="review">
+<h2>Review &amp; Sign</h2>
+<form id="form" autocomplete="off">
+<label>Full name
+<input type="text" id="name" name="name" required maxlength="100"></label>
+<label>Date finished
+<input type="date" id="date" name="date" required></label>
+<label>Document(s) reviewed
+<select id="doc" name="document" required>
+<option value="All documents">All documents</option>
+</select></label>
+<label>Comments (optional)
+<textarea id="comments" name="comments" rows="3" maxlength="1000"></textarea></label>
+<div>
+<span class="lbl">Signature (draw with mouse or finger)</span>
+<canvas id="sig" width="600" height="200"></canvas>
+<button type="button" id="clear" class="secondary">Clear signature</button>
+</div>
+<input type="text" name="website" id="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<label class="check"><input type="checkbox" id="agree" required> I confirm I reviewed the document(s) and this is my signature.</label>
+<button type="submit" id="submit">Submit</button>
+<p id="status" role="status"></p>
+</form>
+</section>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
